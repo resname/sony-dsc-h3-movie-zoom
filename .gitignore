@@ -1,0 +1,8 @@
+# never commit firmware dumps or device backups
+*.bin
+H3_p*.bin
+*nflasha*
+SystemInfo.orig.xml
+SystemInfo.movieZoom.xml
+__pycache__/
+*.pyc
